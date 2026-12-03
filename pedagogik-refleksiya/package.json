@@ -1,0 +1,18 @@
+{
+  "name": "pedagogik-refleksiya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pedagogik amaliyot uchun refleksiv kundalik: amaliyot rahbari, talaba va mentor",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "node --watch --no-warnings server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}
